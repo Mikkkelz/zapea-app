@@ -6,6 +6,6 @@
 
 ![Marcas: Simply y LG webOS probados; otras en pruebas](img/2.webp)
 
-¿Funcionó con tu televisor? [Cuéntanos la marca y el modelo](https://github.com/Mikkkelz/zapea-app/issues). La página es pública: no incluyas datos personales.
+¿Funcionó con tu televisor? Cuéntanos la marca y el modelo en [zapea.app@gmail.com](mailto:zapea.app@gmail.com).
 
 Este repositorio contiene la página y las descargas, no el código fuente. Zapea es una app independiente, sin relación con los fabricantes mencionados.
