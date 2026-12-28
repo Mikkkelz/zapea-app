@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zapea: control remoto para tu televisor</title>
+<meta name="description" content="Convierte tu celular Android en el control de tu televisor, por infrarrojo o Wi-Fi. Gratis y sin anuncios.">
+<meta property="og:title" content="Zapea: tu celular, el control de tu televisor">
+<meta property="og:description" content="Por infrarrojo o Wi-Fi. Gratis y sin anuncios.">
+<meta property="og:image" content="https://mikkkelz.github.io/zapea-app/img/compartir.png">
+<meta property="og:url" content="https://mikkkelz.github.io/zapea-app/">
+<meta name="theme-color" content="#142922">
+<link rel="icon" href="img/icono.png">
+<style>
+@font-face{font-family:Inter;src:url(fuentes/Inter-400.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fuentes/Inter-700.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.6 Inter,system-ui,sans-serif;background:#EFF3EA;color:#142922}
+a{color:inherit;text-underline-offset:.2em}
+img{display:block;max-width:100%;height:auto}
+.w{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+h1,h2{font-weight:700;letter-spacing:-.045em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(3rem,9vw,5.6rem)}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1.75rem}
+h3{margin:0 0 .3rem;font-size:1.2rem;letter-spacing:-.01em}
+p{margin:0}
+.top{background:#254E43;color:#EFF3EA;overflow:hidden}
+nav{display:flex;align-items:center;gap:.75rem;padding:1.25rem 0}
+nav img{width:40px;border-radius:11px}
+nav b{font-size:1.2rem;margin-right:auto}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:end;padding-top:clamp(2rem,6vw,5rem)}
+.hero>div{padding-bottom:clamp(2.5rem,7vw,6rem)}
+.hero p{font-size:1.25rem;max-width:30rem;margin:1.5rem 0 2rem;color:#DCE6D9}
+.hero .tel{width:min(100%,19rem);justify-self:center;border:8px solid #142922;border-bottom:0;border-radius:36px 36px 0 0;max-height:32rem;object-fit:cover;object-position:top}
+.btn{display:inline-block;padding:1rem 1.6rem;border-radius:99px;background:#D4F769;color:#142922;font-weight:700;text-decoration:none}
+.btn:hover{background:#e2ff86}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #FF8073;outline-offset:3px}
+.hero small{display:block;margin-top:1rem;color:#AFC2B7;font-size:.95rem}
+section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.g img{border-radius:20px}
+.sage{background:#DCE6D9}
+.lime{background:#D4F769}
+table{width:100%;border-collapse:collapse}
+td,th{padding:.9rem .75rem .9rem 0;text-align:left;border-bottom:1px solid #14292233;vertical-align:top}
+.lime p{margin-top:1.25rem}
+ol{list-style:none;counter-reset:n;padding:0;margin:0;display:grid;gap:1.5rem;max-width:44rem}
+li{counter-increment:n;padding-left:3.5rem;position:relative}
+li::before{content:counter(n);position:absolute;left:0;top:-.1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:#254E43;color:#D4F769;font-weight:700;display:grid;place-items:center}
+code{font-size:.82rem;overflow-wrap:anywhere}
+details{margin-top:2rem;max-width:44rem}
+summary{cursor:pointer;font-weight:700}
+.dark{background:#142922;color:#EFF3EA}
+.dark p{max-width:38rem;margin-bottom:1.75rem;color:#DCE6D9}
+.dark h2{margin-bottom:1rem}
+.cor{color:#FF8073}
+footer{padding:2rem 0;font-size:.95rem;background:#142922;color:#AFC2B7;border-top:1px solid #355F51}
+footer p{margin-bottom:.75rem}
+footer a{margin-right:1.25rem}
+@media(max-width:46rem){.hero,.g{grid-template-columns:1fr}.hero>div{padding-bottom:0}.hero .tel{max-height:24rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<nav><img src="img/icono.png" alt="" width="40" height="40"><b>Zapea</b><a href="#instalar">Cómo instalar</a></nav>
+<div class="hero"><div>
+<h1>Tu celular, tu control</h1>
+<p>Controla tu televisor desde Android, por infrarrojo o Wi-Fi. Pensada para las marcas que otras apps olvidan.</p>
+<a class="btn" href="https://github.com/Mikkkelz/zapea-app/releases/latest/download/zapea.apk">Descargar para Android</a>
+<small>Versión 1.0.0 · 33 MB · Android 7 o posterior · Gratis y sin anuncios</small>
+</div><img class="tel" src="img/wifi.webp" width="540" height="1080" alt="Control de Zapea con encendido, volumen, canales y flechas"></div>
+</div></header>
+<main>
+<section class="sage"><div class="w"><h2>Dos formas de controlar</h2><div class="g">
+<img src="img/4.webp" width="2048" height="1000" loading="lazy" alt="Infrarrojo: apunta el celular al TV, prueba subir el volumen y guarda si responde. No hace falta Wi-Fi.">
+<img src="img/3.webp" width="2048" height="1000" loading="lazy" alt="Wi-Fi: conecta el celular y el televisor a la misma red, búscalo y vincúlalo.">
+<img src="img/5.webp" width="2048" height="1000" loading="lazy" alt="Lo esencial del control: enciende el televisor, ajusta volumen y canales, navega y confirma con OK.">
+<img src="img/6.webp" width="2048" height="1000" loading="lazy" alt="Wi-Fi si tu televisor es inteligente; infrarrojo si tu celular tiene emisor, como muchos Xiaomi, Redmi y Poco.">
+</div></div></section>
+<section class="lime"><div class="w"><h2>¿Funciona con tu televisor?</h2>
+<table><thead><tr><th>Televisor</th><th>Modo</th><th>Estado</th></tr></thead><tbody>
+<tr><td><b>Simply</b></td><td>Infrarrojo</td><td>Probado</td></tr>
+<tr><td><b>LG webOS</b></td><td>Wi-Fi</td><td>Probado</td></tr>
+<tr><td><b>Google TV y Android TV</b></td><td>Wi-Fi</td><td>En pruebas</td></tr>
+<tr><td><b>Samsung desde 2016</b></td><td>Wi-Fi</td><td>En pruebas</td></tr>
+<tr><td><b>Otras marcas</b></td><td>Infrarrojo</td><td>Zapea prueba los códigos que conoce</td></tr>
+</tbody></table>
+<p>La compatibilidad depende del modelo. <a href="https://github.com/Mikkkelz/zapea-app/issues">Cuéntanos si funcionó con el tuyo</a>: la página es pública, así que no incluyas datos personales.</p>
+</div></section>
+<section id="instalar"><div class="w"><h2>Cómo instalar</h2><ol>
+<li><h3>Descarga el archivo</h3><p>Toca <a href="https://github.com/Mikkkelz/zapea-app/releases/latest/download/zapea.apk">Descargar para Android</a> desde tu celular.</p></li>
+<li><h3>Permite la instalación</h3><p>Al abrirlo, Android te pedirá permitir apps de tu navegador. Es normal en las apps que no vienen de Google Play. Puedes quitar ese permiso después.</p></li>
+<li><h3>Agrega tu televisor</h3><p>Abre Zapea, elige infrarrojo o Wi-Fi y sigue los pasos.</p></li>
+</ol>
+<details><summary>Comprobar que el archivo es auténtico</summary><p>SHA-256 de zapea.apk 1.0.0:</p><code>f95a7763e8241df81f7a5114f58712a941c6c7574633d48dd8720eda93cec3c9</code></details>
+</div></section>
+<section class="dark"><div class="w"><h2><span class="cor" aria-hidden="true">♥</span> Ayúdanos a llegar a Google Play</h2>
+<p>Zapea es gratis. La meta es de 35 USD: 25 para la cuenta de publicación y el resto para comisiones y otros gastos. Aportar es voluntario.</p>
+<a class="btn" href="https://ko-fi.com/mikkkelz/goal?g=0">Aportar en Ko-fi</a></div></section>
+</main>
+<footer><div class="w"><p>Zapea es una app independiente, sin relación con los fabricantes mencionados. Las marcas pertenecen a sus dueños.</p>
+<a href="https://mikkkelz.github.io/zapea-privacidad/">Privacidad</a><a href="https://github.com/Mikkkelz/zapea-app/issues">Consultas</a></div></footer>
+</body></html>
